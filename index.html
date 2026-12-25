@@ -1,0 +1,1121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mahnoor Ali - Aspiring Web Developer, CIT Student and Creative Designer. Explore my skills and web development projects.">
+<title>MAHNOORALI | Web Developer Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #83bd36;
+  --dark: #203f25;
+  --deep: #294f2c;
+  --cream: #f8f8ed;
+  --light: #eaf2d8;
+  --white: #ffffff;
+  --muted: #77836d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  overflow-x: hidden;
+}
+
+a { text-decoration: none; color: inherit; }
+
+button { font-family: inherit; cursor: pointer; }
+
+.container {
+  width: 86%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(248,248,237,.92);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid #dfe8d0;
+}
+
+nav {
+  min-height: 76px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.brand span { color: var(--green); }
+
+.brand small {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 17px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.nav-links a:hover { color: var(--green); }
+
+.nav-btn {
+  background: var(--deep);
+  color: white !important;
+  padding: 12px 21px;
+  border-radius: 30px;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: 0;
+  color: var(--dark);
+  font-size: 28px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 690px;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(circle at 85% 25%, #d8ecb5 0, transparent 35%),
+    linear-gradient(130deg, #faf9ef, #edf4d9);
+  overflow: hidden;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  align-items: center;
+  gap: 50px;
+  padding: 90px 0;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #729d3d;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(55px, 7vw, 92px);
+  line-height: 1.05;
+  margin: 25px 0;
+}
+
+.hero h1 span { color: var(--green); }
+
+.hero h2 {
+  font-size: 19px;
+  font-weight: 500;
+  color: var(--deep);
+}
+
+.hero p {
+  margin: 22px 0 30px;
+  max-width: 550px;
+  font-size: 15px;
+  line-height: 2;
+  color: var(--muted);
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 15px 25px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  border-radius: 35px;
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid var(--deep);
+  transition: .3s;
+}
+
+.btn-primary {
+  background: var(--deep);
+  color: white;
+}
+
+.btn-outline {
+  color: var(--deep);
+}
+
+.btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px #345c2830;
+}
+
+.hero-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.flower-circle {
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: linear-gradient(145deg,#d7edb0,#8dbf50);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 30px 70px #789d4630;
+  animation: float 5s ease-in-out infinite;
+  position: relative;
+}
+
+.flower-circle::before {
+  content: "✿";
+  position: absolute;
+  font-size: 220px;
+  color: #f8f8ed;
+  opacity: .9;
+}
+
+.flower-circle::after {
+  content: "M";
+  font-family: 'Playfair Display',serif;
+  font-size: 85px;
+  font-weight: bold;
+  color: var(--deep);
+  z-index: 2;
+}
+
+.floating-flower {
+  position: absolute;
+  color: var(--green);
+  font-size: 48px;
+  animation: spin 12s linear infinite;
+}
+
+.f1 { top: 5px; right: 15px; }
+.f2 { bottom: 0; left: 0; font-size: 35px; }
+.f3 { top: 50%; left: -35px; font-size: 25px; }
+
+@keyframes float {
+  50% { transform: translateY(-17px); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* COMMON SECTIONS */
+
+section { padding: 100px 0; }
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-heading .tag {
+  color: #7ea942;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(35px,5vw,49px);
+  margin: 15px 0;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.about-image {
+  min-height: 390px;
+  background: linear-gradient(145deg,#d8eab7,#91bd5b);
+  border-radius: 45% 45% 25px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 130px;
+  position: relative;
+}
+
+.about-image::after {
+  content: "Creative mind • Curious soul";
+  position: absolute;
+  bottom: 20px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: var(--deep);
+}
+
+.about-info h3 {
+  font-family: 'Playfair Display',serif;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.about-info p {
+  font-size: 14px;
+  line-height: 2;
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+.about-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
+  margin-top: 25px;
+}
+
+.detail {
+  border-left: 3px solid var(--green);
+  padding-left: 12px;
+  font-size: 13px;
+}
+
+.detail strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* SKILLS */
+
+.skills-section { background: var(--light); }
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.skill-card {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  transition: .4s;
+}
+
+.skill-card:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 15px 35px #425d291b;
+}
+
+.skill-icon { font-size: 34px; }
+
+.skill-card h3 {
+  font-family: 'Playfair Display',serif;
+  font-size: 23px;
+  margin: 15px 0 8px;
+}
+
+.skill-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.level {
+  height: 6px;
+  background: #e9eedf;
+  border-radius: 20px;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+.level span {
+  height: 100%;
+  width: 0;
+  display: block;
+  background: var(--green);
+  border-radius: 20px;
+  transition: width 1.5s ease;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 30px;
+}
+
+.project {
+  border: 1px solid #e2e9d9;
+  border-radius: 22px;
+  overflow: hidden;
+  background: white;
+  transition: .4s;
+}
+
+.project:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px #354e2520;
+}
+
+.project-preview {
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg,#e1efc9,#a9ce79);
+  font-size: 75px;
+  position: relative;
+}
+
+.project-preview.purple {
+  background: linear-gradient(135deg,#e8e6c9,#c2d69b);
+}
+
+.project-content { padding: 27px; }
+
+.project-content h3 {
+  font-family: 'Playfair Display',serif;
+  font-size: 27px;
+}
+
+.project-content p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.8;
+  margin: 12px 0 20px;
+}
+
+.project-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.project-tags span {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: var(--light);
+  font-size: 10px;
+  color: var(--deep);
+}
+
+.project-link {
+  color: #548e32;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.project-link:hover { text-decoration: underline; }
+
+/* EDUCATION */
+
+.education-section { background: #eff3df; }
+
+.timeline {
+  max-width: 700px;
+  margin: auto;
+  border-left: 2px solid var(--green);
+  padding-left: 35px;
+}
+
+.timeline-item {
+  position: relative;
+  padding: 5px 0 40px;
+}
+
+.timeline-item::before {
+  content: "✿";
+  position: absolute;
+  left: -48px;
+  top: 0;
+  font-size: 20px;
+  color: #74ad38;
+}
+
+.timeline-item h3 {
+  font-family: 'Playfair Display',serif;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.timeline-item p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* SERVICES */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.service {
+  text-align: center;
+  padding: 35px 22px;
+  border-radius: 20px;
+  background: white;
+  border: 1px solid #e8eddf;
+}
+
+.service div { font-size: 40px; }
+
+.service h3 {
+  font-family: 'Playfair Display',serif;
+  margin: 15px 0 10px;
+}
+
+.service p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* CONTACT */
+
+.contact-section {
+  background: linear-gradient(120deg,#dceebd,#b7d88b);
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(36px,6vw,55px);
+  margin: 20px 0;
+}
+
+.contact-section p {
+  color: #546e43;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.contact-section .btn {
+  background: var(--deep);
+  color: white;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 35px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.socials a:hover { color: white; }
+
+/* FOOTER */
+
+footer {
+  padding: 30px 0;
+  background: #213f27;
+  color: white;
+  text-align: center;
+  font-size: 12px;
+  line-height: 2;
+}
+
+footer span { color: #b6db82; }
+
+/* REVEAL */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(45px);
+  transition: opacity .8s ease,transform .8s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.from-left { transform: translateX(-55px); }
+.from-right { transform: translateX(55px); }
+
+.from-left.show,.from-right.show {
+  transform: translateX(0);
+}
+
+/* PRINT CV */
+
+.cv-print { display: none; }
+
+@media print {
+  body { background: white; color: #222; }
+  header, main, footer, .cv-print button { display: none !important; }
+  .cv-print {
+    display: block !important;
+    padding: 35px;
+    font-family: Arial,sans-serif;
+  }
+  .cv-print h1 { font-size: 30px; color: #294f2c; }
+  .cv-print h2 {
+    font-size: 17px;
+    margin: 20px 0 8px;
+    color: #397a36;
+    border-bottom: 1px solid #aaa;
+    padding-bottom: 5px;
+  }
+  .cv-print p, .cv-print li {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+  .menu-btn { display: block; }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: var(--cream);
+    flex-direction: column;
+    gap: 22px;
+    border-bottom: 1px solid #dfe8d0;
+  }
+
+  .nav-links.open { display: flex; }
+
+  .hero-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero p { margin-left: auto; margin-right: auto; }
+  .buttons { justify-content: center; }
+
+  .flower-circle {
+    width: 260px;
+    height: 260px;
+  }
+
+  .flower-circle::before { font-size: 165px; }
+
+  .about-grid { grid-template-columns: 1fr; }
+  .about-image { min-height: 300px; }
+
+  .skills-grid,.services-grid { grid-template-columns: repeat(2,1fr); }
+}
+
+@media(max-width:550px) {
+  .container { width: 90%; }
+  section { padding: 75px 0; }
+  .skills-grid,.services-grid,.projects-grid { grid-template-columns: 1fr; }
+  .about-details { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 55px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav class="container">
+    <a class="brand" href="#home">MAHNOOR<span>ALI</span><small> ✿</small></a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav-btn">Let's Talk ↗</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container hero-content">
+
+    <div class="reveal from-left">
+      <div class="eyebrow">✿ Welcome to my portfolio</div>
+
+      <h1>Hi, I'm<br><span>Mahnoor Ali.</span></h1>
+
+      <h2>Aspiring Web Developer & Creative Designer</h2>
+
+      <p>
+        I create beautiful digital experiences through creativity,
+        technology and continuous learning. I am passionate about
+        web development and turning ideas into reality.
+      </p>
+
+      <div class="buttons">
+        <a href="#projects" class="btn btn-primary">Explore My Work ↗</a>
+        <button class="btn btn-outline" onclick="downloadCV()">Download CV ↓</button>
+      </div>
+    </div>
+
+    <div class="hero-art reveal from-right">
+      <div class="flower-circle"></div>
+      <div class="floating-flower f1">✿</div>
+      <div class="floating-flower f2">❀</div>
+      <div class="floating-flower f3">✧</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+  <div class="container">
+    <div class="section-heading reveal">
+      <div class="tag">GET TO KNOW ME</div>
+      <h2>About Me <span style="color:#83bd36">✿</span></h2>
+      <p>A little story about my learning journey.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-image reveal from-left">🌷</div>
+
+      <div class="about-info reveal from-right">
+        <h3>Learning Today.<br>Creating Tomorrow.</h3>
+
+        <p>
+          Hello! I am Mahnoor Ali, a second-year student and
+          a CIT student with a passion for technology and
+          creative digital experiences.
+        </p>
+
+        <p>
+          I am developing my skills in HTML, CSS, JavaScript
+          and Python. I enjoy designing websites, experimenting
+          with layouts and building practical projects.
+        </p>
+
+        <p>
+          My goal is to become a skilled Web Developer,
+          work with international clients and keep growing
+          through real-world experience.
+        </p>
+
+        <div class="about-details">
+          <div class="detail">
+            <strong>Education</strong>
+            Intermediate – Second Year
+          </div>
+          <div class="detail">
+            <strong>Current Learning</strong>
+            CIT & Web Development
+          </div>
+          <div class="detail">
+            <strong>Interest</strong>
+            Design & Technology
+          </div>
+          <div class="detail">
+            <strong>Goal</strong>
+            Professional Web Developer
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+
+<section class="skills-section" id="skills">
+  <div class="container">
+    <div class="section-heading reveal">
+      <div class="tag">WHAT I AM LEARNING</div>
+      <h2>My Skills & Tools</h2>
+      <p>Growing my technical knowledge step by step.</p>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🌐</div>
+        <h3>HTML5</h3>
+        <p>Building structured and accessible web pages.</p>
+        <div class="level"><span data-width="75%"></span></div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🎨</div>
+        <h3>CSS3</h3>
+        <p>Creating layouts, colours, animations and responsive designs.</p>
+        <div class="level"><span data-width="65%"></span></div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">⚡</div>
+        <h3>JavaScript</h3>
+        <p>Learning interactive website functionality.</p>
+        <div class="level"><span data-width="30%"></span></div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🐍</div>
+        <h3>Python</h3>
+        <p>Learning programming fundamentals and problem solving.</p>
+        <div class="level"><span data-width="25%"></span></div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">💻</div>
+        <h3>VS Code</h3>
+        <p>Writing, editing and organizing web development code.</p>
+        <div class="level"><span data-width="65%"></span></div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🚀</div>
+        <h3>GitHub & Deployment</h3>
+        <p>Learning project management and website publishing.</p>
+        <div class="level"><span data-width="35%"></span></div>
+      </div>
+
+    </div>
+    <p style="text-align:center;font-size:11px;color:#77836d;margin-top:25px;">
+      Skill indicators are self-assessments and can be updated as I progress.
+    </p>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+  <div class="container">
+    <div class="section-heading reveal">
+      <div class="tag">MY CREATIVE WORK</div>
+      <h2>Featured Projects</h2>
+      <p>Some of my website development work and practice projects.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project reveal">
+        <div class="project-preview">🏫</div>
+
+        <div class="project-content">
+          <h3>Nova International School</h3>
+          <p>
+            A school management website concept with separate
+            Admin, Teacher, Student and Parent portals.
+            Designed to organize academic information.
+          </p>
+
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Frontend Demo</span>
+          </div>
+
+          <!-- Replace this URL with your deployed project -->
+          <a class="project-link" href="https://your-nova-project.vercel.app"
+             target="_blank" rel="noopener noreferrer">
+             View Live Project ↗
+          </a>
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-preview purple">🌿</div>
+
+        <div class="project-content">
+          <h3>Personal Portfolio Website</h3>
+          <p>
+            A creative personal portfolio showcasing my
+            introduction, learning journey, skills and
+            professional web development goals.
+          </p>
+
+          <div class="project-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Responsive Design</span>
+            <span>Animations</span>
+          </div>
+
+          <!-- Replace this URL with your deployed portfolio -->
+          <a class="project-link" href="https://your-portfolio.vercel.app"
+             target="_blank" rel="noopener noreferrer">
+             View Live Project ↗
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+
+<section class="education-section" id="education">
+  <div class="container">
+    <div class="section-heading reveal">
+      <div class="tag">MY JOURNEY</div>
+      <h2>Education & Learning</h2>
+      <p>Every day is a new opportunity to learn.</p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <h3>Intermediate – Second Year</h3>
+        <p>
+          Currently continuing my intermediate education
+          and developing my academic knowledge.
+        </p>
+      </div>
+
+      <div class="timeline-item reveal">
+        <h3>CIT – Computer Information Technology</h3>
+        <p>
+          Learning computer technology, digital skills,
+          programming fundamentals and practical computer knowledge.
+        </p>
+      </div>
+
+      <div class="timeline-item reveal">
+        <h3>Self-Learning Web Development</h3>
+        <p>
+          Practicing HTML, CSS, JavaScript and Python
+          through personal projects and independent learning.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+  <div class="container">
+    <div class="section-heading reveal">
+      <div class="tag">WHAT I AM WORKING TOWARDS</div>
+      <h2>My Focus Areas</h2>
+      <p>Creative and technical areas I am developing.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service reveal">
+        <div>💻</div>
+        <h3>Website Development</h3>
+        <p>Practicing modern website structures and frontend development.</p>
+      </div>
+
+      <div class="service reveal">
+        <div>🎀</div>
+        <h3>Web Designing</h3>
+        <p>Exploring beautiful layouts, colours and user-friendly designs.</p>
+      </div>
+
+      <div class="service reveal">
+        <div>✨</div>
+        <h3>Creative Solutions</h3>
+        <p>Turning creative ideas into practical digital projects.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact-section" id="contact">
+  <div class="container reveal">
+    <div class="eyebrow">HAVE A PROJECT IN MIND?</div>
+    <h2>Let's Create Something<br>Beautiful Together.</h2>
+    <p>
+      I am always interested in learning, collaborating
+      and exploring new opportunities.
+    </p>
+
+    <!-- Replace with your actual email -->
+    <a href="mailto:your@email.com" class="btn">
+      Get In Touch ↗
+    </a>
+
+    <div class="socials">
+      <!-- Add your actual profile links -->
+      <a href="https://github.com/yourusername" target="_blank">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/yourusername/" target="_blank">LinkedIn ↗</a>
+      <a href="mailto:your@email.com">Email ↗</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p>Designed with <span>✿</span> and creativity by MAHNOORALI.</p>
+    <p>© <span id="year"></span> MAHNOORALI. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- PRINTABLE CV CONTENT -->
+
+<div class="cv-print">
+  <h1>MAHNOOR ALI</h1>
+  <p>Aspiring Web Developer | CIT Student</p>
+  <p>Email: your@email.com | Portfolio: Add your website URL</p>
+  <p>GitHub: Add your GitHub URL | LinkedIn: Add your LinkedIn URL</p>
+
+  <h2>PROFESSIONAL SUMMARY</h2>
+  <p>
+    Aspiring Web Developer and CIT student with an interest
+    in frontend development, creative web design and programming.
+    Currently developing practical skills through independent
+    learning and personal website projects.
+  </p>
+
+  <h2>TECHNICAL SKILLS</h2>
+  <ul>
+    <li>HTML5 and CSS3 – Learning and practical projects</li>
+    <li>JavaScript – Beginner / Learning</li>
+    <li>Python – Beginner / Learning</li>
+    <li>Responsive Web Design</li>
+    <li>Visual Studio Code</li>
+    <li>GitHub and website deployment – Learning</li>
+  </ul>
+
+  <h2>PROJECT EXPERIENCE</h2>
+  <p><strong>Nova International School:</strong>
+  Frontend school management website concept with role-based portals.</p>
+  <p><strong>Personal Portfolio:</strong>
+  Personal website showcasing skills, education and web design work.</p>
+
+  <h2>EDUCATION</h2>
+  <p>Intermediate – Second Year (Currently Studying)</p>
+  <p>Computer Information Technology (CIT) – Student</p>
+
+  <h2>CAREER OBJECTIVE</h2>
+  <p>
+    To continue developing my web development skills,
+    gain practical experience and contribute to creative
+    digital projects.
+  </p>
+</div>
+
+<script>
+
+// MOBILE MENU
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", isOpen);
+  menuBtn.textContent = isOpen ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.textContent = "☰";
+  });
+});
+
+// SCROLL REVEAL ANIMATION
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+
+      const bars = entry.target.querySelectorAll(".level span");
+      bars.forEach(bar => {
+        bar.style.width = bar.dataset.width;
+      });
+
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+// DOWNLOAD CV AS PDF
+
+function downloadCV() {
+  window.print();
+}
+
+// AUTOMATIC COPYRIGHT YEAR
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
